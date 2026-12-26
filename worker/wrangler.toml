@@ -1,0 +1,17 @@
+name = "puxxza-activation"
+main = "index.js"
+compatibility_date = "2024-11-01"
+
+# ── KV: เก็บสถานะคีย์/เครื่อง/IP ──
+# สร้างด้วย:  npx wrangler kv namespace create ACT
+# แล้วเอา id ที่ได้มาใส่ตรงนี้
+[[kv_namespaces]]
+binding = "ACT"
+id = "PUT_KV_ID_HERE"
+
+# ── ตัวแปร (public key ใส่ได้เลย ไม่ลับ) ──
+[vars]
+PXZ_PUBKEY = "IWrdQtgPDT1ULScTZRgnyAnIoLqp-eRWkmzG4MVY2AM.ReuUujdXjfFAGhJARWsh3kzItbG2RkR9t2vdwCXAf00"   # รูปแบบ "x.y" จาก Key Studio แท็บตั้งค่า
+
+# ── ADMIN_TOKEN เป็นความลับ ตั้งด้วย (อย่าใส่ในไฟล์นี้) ──
+#   npx wrangler secret put ADMIN_TOKEN
