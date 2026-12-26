@@ -11,7 +11,7 @@ id = "PUT_KV_ID_HERE"
 
 # ── ตัวแปร (public key ใส่ได้เลย ไม่ลับ) ──
 [vars]
-PXZ_PUBKEY = "IyWNObDXNQPtYnZeQxSPcTFwjxJIGAIq9ESyNDRVmpQ.oiTDudLJEsP2uItJ1pDUm1fLtlb8mDUg5cQUXtgNyzA"   # รูปแบบ "x.y" จาก Key Studio แท็บตั้งค่า
+PXZ_PUBKEY = "0iE-8kz8PGzC3iRftruz9ONjhTmiWb-p39UPGi7dNns.mwAVFmLxeIJ_0L5fgl69H9jP87_ZsVlCif87yjDZc-w"   # รูปแบบ "x.y" จาก Key Studio แท็บตั้งค่า
 
 # ── ADMIN_TOKEN เป็นความลับ ตั้งด้วย (อย่าใส่ในไฟล์นี้) ──
 #   npx wrangler secret put ADMIN_TOKEN
